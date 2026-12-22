@@ -4,6 +4,9 @@ Software Engineer from **Chennai, Tamil Nadu**, building robust web applications
 
 ## 🛠️ Tech Stack
 
+### 💻 Programming Languages
+`Java` `Python` `Rust` `Go` `JavaScript` `TypeScript` `Kotlin` `SQL` `PowerShell`
+
 ### 🎨 Frontend
 `HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Material UI` `gluestack UI`
 
@@ -23,13 +26,16 @@ Software Engineer from **Chennai, Tamil Nadu**, building robust web applications
 `TCP/IP` `HTTP/HTTPS` `DNS` `REST` `Load Balancing` `API Security`
 
 ### 🧮 DSA & Computer Science
-`Data Structures` `Algorithms` `OOP` `Design Patterns` `System Design` `Problem Solving`
+`Data Structures` `Algorithms` `DSA` `OOP` `Design Patterns` `System Design` `HLD` `LLD` `Problem Solving` `Competitive Programming`
 
 ### 🗄️ Databases
 `MySQL` `PostgreSQL` `MongoDB` `Redis` `SQL`
 
-### 🤖 AI & Tools
-`LLM Apps` `AI Agents` `Git` `GitHub` `VS Code` `Android Studio` `Postman`
+### 🤖 AI / ML / Data Science
+`Artificial Intelligence` `Machine Learning` `Deep Learning` `Data Science` `LLM Apps` `AI Agents` `Prompt Engineering` `Data Analysis` `Pandas` `NumPy` `Scikit-learn` `TensorFlow` `PyTorch`
+
+### 🧰 Tools
+`Git` `GitHub` `VS Code` `Android Studio` `Postman` `IntelliJ IDEA`
 
 ## 🚀 Featured projects
 - [tneb-calculator](https://github.com/Aamirmalick/tneb-calculator) — Tamil Nadu electricity bill calculator with detailed breakdowns
