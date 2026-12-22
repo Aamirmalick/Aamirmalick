@@ -46,6 +46,38 @@
 ### 🧰 Tools
 `Git` `GitHub` `VS Code` `Android Studio` `Postman` `IntelliJ IDEA`
 
+## 📂 Repositories by Category
+
+### 🎨 Frontend
+- [tneb-calculator](https://github.com/Aamirmalick/tneb-calculator) — TNEB electricity bill calculator (React)
+- [digital-ecommerce](https://github.com/Aamirmalick/digital-ecommerce) — Full-stack marketplace (Next.js, TypeScript)
+- 🔒 Frontend-Code-Repository — HTML/CSS/JavaScript practice
+
+### ⚙️ Backend
+- 🔒 Backend-Code-Repo — Spring Boot, caching, messaging, AOP, transactions
+- 🔒 URL-Shortener — Spring Boot URL shortener service
+- [config-service](https://github.com/Aamirmalick/config-service) — Configuration service experiments
+
+### 📱 Mobile Development
+- 🔒 landapp — Land measurement converter (React Native / Expo, Android)
+
+### ☁️ Cloud
+- 🔒 Openshift-Basic-App — OpenShift deployment practice
+- [deployment-project-files](https://github.com/Aamirmalick/deployment-project-files) — Spring Boot deployment setup
+
+### 🔁 DevOps
+- [devops-workspace](https://github.com/Aamirmalick/devops-workspace) — CI/CD, Docker, PowerShell, Windows scripts
+- [pipeline-test](https://github.com/Aamirmalick/pipeline-test) — Spring Boot + Docker CI/CD practice
+- 🔒 Pipeline-Demo — CI/CD pipeline demo
+
+### 🤖 AI / ML / Data Science
+- 🔒 Filezy — FileNexa file management app (Next.js, TypeScript)
+
+### 🧮 DSA & Utilities
+- 🔒 Time-Calculation — Java time calculation utility
+- [GIT-Practice-Code](https://github.com/Aamirmalick/GIT-Practice-Code) — Git practice
+- 🔒 Notes — Personal notes and learning references
+
 ## 🚀 Featured projects
 - [tneb-calculator](https://github.com/Aamirmalick/tneb-calculator) — Tamil Nadu electricity bill calculator with detailed breakdowns
 - [digital-ecommerce](https://github.com/Aamirmalick/digital-ecommerce) — Full-stack digital products marketplace (Next.js 14, tRPC, Payload)
