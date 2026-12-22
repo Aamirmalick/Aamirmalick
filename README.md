@@ -46,6 +46,19 @@
 ### 🧰 Tools
 `Git` `GitHub` `VS Code` `Android Studio` `Postman` `IntelliJ IDEA`
 
+## 🗂️ GitHub Projects
+
+Repositories are mapped into category projects:
+
+- 🎨 [Frontend Projects](https://github.com/users/Aamirmalick/projects/7)
+- ⚙️ [Backend Projects](https://github.com/users/Aamirmalick/projects/6)
+- 📱 [Mobile Development Projects](https://github.com/users/Aamirmalick/projects/8)
+- ☁️ [Cloud Projects](https://github.com/users/Aamirmalick/projects/9)
+- 🔁 [DevOps Projects](https://github.com/users/Aamirmalick/projects/10)
+- 🤖 [AI ML Data Science Projects](https://github.com/users/Aamirmalick/projects/11)
+- 🧮 [DSA and Utilities Projects](https://github.com/users/Aamirmalick/projects/12)
+- 🏗️ [System Design Projects](https://github.com/users/Aamirmalick/projects/13)
+
 ## 📂 Repositories by Category
 
 ### 🎨 Frontend
