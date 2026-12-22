@@ -1,6 +1,6 @@
 # Hi, I'm Aamir Malick 👋
 
-Software Engineer from **Chennai, Tamil Nadu**, building robust web applications, scalable backend APIs, DevOps automation and Android apps.
+**Software Engineer** based in **Chennai, Tamil Nadu**, specializing in scalable backend systems, cloud-native architecture, DevOps automation, AI/ML solutions and premium Android applications. I design and build production-grade software — from high-performance APIs and distributed systems to intelligent, user-focused products.
 
 ## 🛠️ Tech Stack
 
