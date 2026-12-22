@@ -2,11 +2,34 @@
 
 Software Engineer from **Chennai, Tamil Nadu**, building robust web applications, scalable backend APIs, DevOps automation and Android apps.
 
-## 🛠️ Tech I work with
-- **Backend:** Java, Spring Boot, Spring Cloud, REST APIs
-- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
-- **DevOps:** Docker, CI/CD pipelines, OpenShift, PowerShell automation
-- **Mobile & Desktop:** Android, React Native, Electron
+## 🛠️ Tech Stack
+
+### 🎨 Frontend
+`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Material UI` `gluestack UI`
+
+### ⚙️ Backend
+`Java` `Spring Boot` `Spring Cloud` `Node.js` `REST APIs` `Microservices` `Maven`
+
+### 📱 Mobile & Desktop Apps
+`Android` `React Native` `Kotlin` `Electron` `PDF Tools` `Fingerprint Auth`
+
+### ☁️ Cloud
+`AWS` `OpenShift` `Docker` `Kubernetes` `Cloud Deployment`
+
+### 🔁 DevOps
+`CI/CD` `Jenkins` `GitHub Actions` `Docker` `PowerShell` `Windows Automation` `Linux`
+
+### 🌐 Networking
+`TCP/IP` `HTTP/HTTPS` `DNS` `REST` `Load Balancing` `API Security`
+
+### 🧮 DSA & Computer Science
+`Data Structures` `Algorithms` `OOP` `Design Patterns` `System Design` `Problem Solving`
+
+### 🗄️ Databases
+`MySQL` `PostgreSQL` `MongoDB` `Redis` `SQL`
+
+### 🤖 AI & Tools
+`LLM Apps` `AI Agents` `Git` `GitHub` `VS Code` `Android Studio` `Postman`
 
 ## 🚀 Featured projects
 - [tneb-calculator](https://github.com/Aamirmalick/tneb-calculator) — Tamil Nadu electricity bill calculator with detailed breakdowns
