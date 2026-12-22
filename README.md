@@ -7,32 +7,41 @@
 ### 💻 Programming Languages
 `Java` `Python` `Rust` `Go` `JavaScript` `TypeScript` `Kotlin` `SQL` `PowerShell`
 
-### 🎨 Frontend
-`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Material UI` `gluestack UI`
+### 🎨 Frontend Development
+`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Material UI` `gluestack UI` `Responsive Design`
 
-### ⚙️ Backend
-`Java` `Spring Boot` `Spring Cloud` `Node.js` `REST APIs` `Microservices` `Maven`
+### ⚙️ Backend Development
+`Java` `Spring Boot` `Spring Cloud` `Node.js` `Rust` `Go` `Python` `REST APIs` `Microservices` `Maven` `API Security`
 
-### 📱 Mobile & Desktop Apps
-`Android` `React Native` `Kotlin` `Electron` `PDF Tools` `Fingerprint Auth`
+### 📱 Mobile Development
+`Android` `React Native` `Kotlin` `Expo` `Electron` `PDF Tools` `Fingerprint Authentication`
 
 ### ☁️ Cloud
-`AWS` `OpenShift` `Docker` `Kubernetes` `Cloud Deployment`
+`AWS` `OpenShift` `Docker` `Kubernetes` `Cloud Deployment` `Cloud-Native Architecture`
 
 ### 🔁 DevOps
-`CI/CD` `Jenkins` `GitHub Actions` `Docker` `PowerShell` `Windows Automation` `Linux`
+`CI/CD` `Jenkins` `GitHub Actions` `Docker` `Kubernetes` `PowerShell` `Windows Automation` `Linux Administration`
+
+### 🖥️ Operating Systems
+`Windows` `Linux` `Ubuntu` `Android` `Shell Scripting` `PowerShell`
 
 ### 🌐 Networking
-`TCP/IP` `HTTP/HTTPS` `DNS` `REST` `Load Balancing` `API Security`
+`TCP/IP` `HTTP/HTTPS` `DNS` `REST` `Load Balancing` `Network Security`
+
+### 🧩 Design Patterns
+`Singleton` `Factory` `Builder` `Observer` `Strategy` `MVC` `Repository Pattern` `Dependency Injection` `SOLID Principles`
+
+### 🏗️ System Design
+`HLD` `LLD` `Scalability` `Load Balancing` `Caching` `Message Queues` `Database Sharding` `Distributed Systems`
 
 ### 🧮 DSA & Computer Science
-`Data Structures` `Algorithms` `DSA` `OOP` `Design Patterns` `System Design` `HLD` `LLD` `Problem Solving` `Competitive Programming`
+`Data Structures` `Algorithms` `DSA` `OOP` `Problem Solving` `Competitive Programming`
+
+### 🤖 AI / ML / Data Science
+`Artificial Intelligence` `Machine Learning` `Deep Learning` `Data Science` `LLM Apps` `AI Agents` `Prompt Engineering` `Pandas` `NumPy` `Scikit-learn` `TensorFlow` `PyTorch`
 
 ### 🗄️ Databases
 `MySQL` `PostgreSQL` `MongoDB` `Redis` `SQL`
-
-### 🤖 AI / ML / Data Science
-`Artificial Intelligence` `Machine Learning` `Deep Learning` `Data Science` `LLM Apps` `AI Agents` `Prompt Engineering` `Data Analysis` `Pandas` `NumPy` `Scikit-learn` `TensorFlow` `PyTorch`
 
 ### 🧰 Tools
 `Git` `GitHub` `VS Code` `Android Studio` `Postman` `IntelliJ IDEA`
